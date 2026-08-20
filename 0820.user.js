@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         캐릭터 프롬프트 생성기 사이드바 (배포용)
+// @name         캐릭터 프롬프트 생성기 (배포용)
 // @namespace    http://tampermonkey.net/
-// @version      1.0
-// @description  커스텀 프롬프트 프리셋 지원
+// @version      1.1
+// @description  커스텀 프롬프트 지원
 // @author       호씨나
 // @match        *://*/*
 // @grant        GM_xmlhttpRequest
